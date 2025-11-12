@@ -44,7 +44,8 @@ RUN pip install --no-cache-dir \
       "qrcode" \
       "lxml" \
       "nfelib" \
-      "erpbrasil.edoc"
+      "erpbrasil.edoc" \
+      "python-multipart"
 
 # Copia a aplicação
 COPY main.py /app/main.py
